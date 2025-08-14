@@ -1,0 +1,27 @@
+.stories {
+    display: flex;
+    overflow-x: auto;
+    padding: 10px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .story {
+    flex: 0 0 auto;
+    margin-right: 15px;
+    text-align: center;
+  }
+  
+  .story img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #ff8501;
+    padding: 2px;
+  }
+  
+  .story p {
+    font-size: 12px;
+    margin-top: 5px;
+  }
+  

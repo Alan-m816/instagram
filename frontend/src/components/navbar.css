@@ -1,0 +1,22 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    border-bottom: 1px solid #ddd;
+    background: white;
+    position: sticky;
+    top: 0;
+  }
+  
+  .logo {
+    font-family: 'Billabong', cursive;
+    font-size: 24px;
+  }
+  
+  .nav-icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+  }
+  
